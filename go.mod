@@ -4,6 +4,7 @@ go 1.20
 
 require (
 	github.com/bradleyjkemp/cupaloy/v2 v2.8.0
+	github.com/creack/pty v1.1.25
 	github.com/jedib0t/go-pretty/v6 v6.4.9
 	github.com/stretchr/testify v1.8.4
 	golang.org/x/term v0.14.0
